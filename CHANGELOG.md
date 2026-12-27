@@ -2,6 +2,19 @@
 
 All notable changes to this project are documented in this file.
 
+## [1.3.4]
+
+### Added
+
+- Installation instructions for uv, Poetry, PDM, Pipenv, pixi and conda environments, and a note that Macs with an Intel processor need Python 3.12 or earlier.
+- Tests with a real Teachable Machine export, which compare its predictions with those of the TensorFlow version Google's converter uses.
+- The automated tests now also run on Windows, macOS and Python 3.14, and every week, so that problems with new TensorFlow or Keras releases are found early.
+
+### Changed
+
+- `h5py` is now listed as a dependency. The package already used it, but relied on TensorFlow to install it.
+- The PyPI page has a shorter summary, keywords, and links to the documentation, changelog and issues.
+
 ## [1.3.3] - 2026-11-27
 
 ### Fixed

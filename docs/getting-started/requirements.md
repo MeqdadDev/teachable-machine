@@ -4,17 +4,22 @@
 
 Python 3.9 or later. Your Python version also needs a TensorFlow release that supports it: check
 [TensorFlow's installation guide](https://www.tensorflow.org/install/pip) if pip can't find
-TensorFlow. The package's automated tests run on Python 3.10 to 3.13.
+TensorFlow. The package's automated tests run on Python 3.10 to 3.14, on
+Linux, Windows and macOS.
+
+On a Mac with an Intel processor, use Python 3.12 or earlier. See
+[Intel Macs](installation.md#intel-macs).
 
 ## Dependencies
 
 | Package | Version |
 |---|---|
 | `tensorflow` | 2.16 or later |
+| `h5py` | Any |
 | `numpy` | Any |
 | `Pillow` | Any |
 
-`pip install teachable-machine` installs them for you.
+Installing `teachable-machine` installs them for you.
 
 ## TensorFlow and Keras
 
