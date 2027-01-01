@@ -2,9 +2,44 @@
 
 ## Install the package { #how-to-install-the-package }
 
-```bash
-pip install teachable-machine
-```
+=== "pip"
+
+    ```bash
+    pip install teachable-machine
+    ```
+
+=== "uv"
+
+    ```bash
+    uv add teachable-machine
+    ```
+
+=== "Poetry"
+
+    ```bash
+    poetry add teachable-machine
+    ```
+
+=== "PDM"
+
+    ```bash
+    pdm add teachable-machine
+    ```
+
+=== "Pipenv"
+
+    ```bash
+    pipenv install teachable-machine
+    ```
+
+=== "pixi"
+
+    ```bash
+    pixi add python
+    pixi add --pypi teachable-machine
+    ```
+
+Except for pip, run these inside a project you have already created with that tool.
 
 This also installs TensorFlow, which is large, so the first installation takes a while.
 
@@ -28,11 +63,26 @@ This also installs TensorFlow, which is large, so the first installation takes a
         pip install teachable-machine
         ```
 
-The webcam examples also need OpenCV:
+The webcam examples also need OpenCV. Its package is called `opencv-python`; install it the same way:
 
 ```bash
 pip install opencv-python
 ```
+
+## Install with conda
+
+The package isn't on conda-forge yet. Create a conda environment, then use pip inside it:
+
+```bash
+conda create -n teachable-machine python=3.13 pip
+conda activate teachable-machine
+pip install teachable-machine
+```
+
+## Intel Macs { #intel-macs }
+
+Use Python 3.12 or earlier. TensorFlow no longer releases versions for Intel Macs, and the last one
+that works with this package doesn't support Python 3.13. Macs with Apple silicon aren't affected.
 
 ## Check the installation
 

@@ -3,7 +3,7 @@ from pathlib import Path
 
 from setuptools import setup
 
-with open("README.md", "r") as fh:
+with open("README.md", "r", encoding="utf-8") as fh:
     long_description = fh.read()
 
 
@@ -23,17 +23,29 @@ def _read_version():
 setup(
     name="teachable_machine",
     version=_read_version(),
-    description="A Python package designed to simplify the integration of exported models from Google's Teachable Machine platform into various environments. \
-    This tool was specifically crafted to work seamlessly with Teachable Machine, making it easier to implement and use your trained models.",
+    description="Run image models trained with Google's Teachable Machine in a few lines of Python.",
+    keywords=[
+        "teachable machine",
+        "image classification",
+        "keras",
+        "tensorflow",
+        "machine learning",
+        "computer vision",
+        "education",
+    ],
     py_modules=["teachable_machine"],
     package_dir={"": "src"},
     classifiers=[
+        "Intended Audience :: Developers",
+        "Intended Audience :: Education",
         "Programming Language :: Python :: 3",
         "Programming Language :: Python :: 3.9",
         "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
         "Programming Language :: Python :: 3.12",
         "Programming Language :: Python :: 3.13",
+        "Programming Language :: Python :: 3.14",
+        "Topic :: Scientific/Engineering :: Artificial Intelligence",
         "Topic :: Scientific/Engineering :: Image Processing",
         "Topic :: Scientific/Engineering :: Image Recognition",
         "Topic :: Scientific/Engineering :: Information Analysis",
@@ -43,12 +55,20 @@ setup(
     long_description=long_description,
     long_description_content_type="text/markdown",
     install_requires=[
-        "numpy",
+        "h5py",
+        # TensorFlow 2.22.1 and earlier can't be imported with NumPy 2.6.
+        "numpy<2.6",
         "Pillow",
         "tensorflow>=2.16",
     ],
     python_requires=">=3.9",
     url="https://github.com/MeqdadDev/teachable-machine",
+    project_urls={
+        "Documentation": "https://meqdaddev.github.io/teachable-machine/",
+        "Changelog": "https://meqdaddev.github.io/teachable-machine/project/changelog/",
+        "Source": "https://github.com/MeqdadDev/teachable-machine",
+        "Issues": "https://github.com/MeqdadDev/teachable-machine/issues",
+    },
     author="Meqdad Dev",
     author_email="meqdad.darweesh@gmail.com",
 )

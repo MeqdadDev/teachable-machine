@@ -39,11 +39,15 @@ Since `v1.3.1`, this package patches the model loader to handle both cases, so e
 
 ``` Python >= 3.9 ```
 
+On Macs with an Intel processor, use Python 3.12 or earlier.
+
 ## How to install package
 
 ```bash
 pip install teachable-machine
 ```
+
+It also works with uv, Poetry, PDM, Pipenv, pixi and conda environments: see the [installation guide](https://meqdaddev.github.io/teachable-machine/getting-started/installation/).
 
 ## Example
 
