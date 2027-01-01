@@ -1,5 +1,5 @@
 tensorflow>=2.16
-numpy
+numpy<2.6
 Pillow
 pytest
 pytest-mock

@@ -16,7 +16,7 @@ On a Mac with an Intel processor, use Python 3.12 or earlier. See
 |---|---|
 | `tensorflow` | 2.16 or later |
 | `h5py` | Any |
-| `numpy` | Any |
+| `numpy` | Below 2.6 |
 | `Pillow` | Any |
 
 Installing `teachable-machine` installs them for you.

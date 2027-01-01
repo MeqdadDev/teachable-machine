@@ -56,7 +56,8 @@ setup(
     long_description_content_type="text/markdown",
     install_requires=[
         "h5py",
-        "numpy",
+        # TensorFlow 2.22.1 and earlier can't be imported with NumPy 2.6.
+        "numpy<2.6",
         "Pillow",
         "tensorflow>=2.16",
     ],

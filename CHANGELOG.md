@@ -4,6 +4,10 @@ All notable changes to this project are documented in this file.
 
 ## [1.3.4]
 
+### Fixed
+
+- **New installations failed on Python 3.12 and later**: NumPy 2.6.0, released on 2026-12-28, makes `import tensorflow` fail with `AttributeError: 'builtin_function_or_method' object has no attribute '_tf_api_names'`. The package now installs a NumPy version below 2.6. If you already have the error, run `pip install "numpy<2.6"`.
+
 ### Added
 
 - Installation instructions for uv, Poetry, PDM, Pipenv, pixi and conda environments, and a note that Macs with an Intel processor need Python 3.12 or earlier.
